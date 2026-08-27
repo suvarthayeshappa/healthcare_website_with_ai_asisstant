@@ -1,7 +1,7 @@
 # healthcare_website_with_ai_asisstant
 # CareConnect – Healthcare Support Web App
 
-## 📌 Overview
+##  Overview
 
 **CareConnect** is a simple healthcare support web application prototype designed to connect users with basic support services through an easy-to-use interface.
 
@@ -11,9 +11,9 @@ The application allows users to submit patient support requests, register as vol
 
 ---
 
-## ✨ Features
+##  Features
 
-### 🩺 Patient Support
+###  Patient Support
 
 Users can submit a support request by providing:
 
@@ -25,7 +25,7 @@ Users can submit a support request by providing:
 
 After submission, the application automatically generates a **reference ID** and displays a confirmation message.
 
-### 🤝 Volunteer Registration
+###  Volunteer Registration
 
 Users can register as volunteers by providing:
 
@@ -36,11 +36,11 @@ Users can register as volunteers by providing:
 * Availability
 * Preferred support area
 
-### 📩 Contact Form
+### Contact Form
 
 Users can send general questions or messages through the contact form.
 
-### 🤖 FAQ Assistant
+### FAQ Assistant
 
 The application includes a chatbot concept that provides automated responses to common questions related to:
 
@@ -52,13 +52,13 @@ The application includes a chatbot concept that provides automated responses to 
 
 The chatbot currently uses **keyword-based response logic** as an automation concept.
 
-### 📱 Responsive Design
+###  Responsive Design
 
 The interface is designed to work across desktop and mobile screen sizes.
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * **HTML5** – Web page structure
 * **CSS3** – Styling and responsive design
@@ -66,7 +66,7 @@ The interface is designed to work across desktop and mobile screen sizes.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 CareConnect/
@@ -79,7 +79,7 @@ CareConnect/
 
 ---
 
-## ⚙️ How to Run
+##  How to Run
 
 1. Download or clone the repository.
 2. Open the project folder in VS Code.
@@ -89,7 +89,7 @@ Alternatively, use the **Live Server** extension in VS Code for a better develop
 
 ---
 
-## 🔄 Application Flow
+## Application Flow
 
 ```text
 User
@@ -123,7 +123,7 @@ Relevant Automated Response
 
 ---
 
-## 💡 Automation Concept
+##  Automation Concept
 
 The FAQ Assistant demonstrates how automation can be used to provide immediate responses to frequently asked questions.
 
@@ -131,7 +131,7 @@ For a production version, this concept could be extended using a real AI/NLP ser
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 Possible future enhancements include:
 
@@ -146,7 +146,7 @@ Possible future enhancements include:
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 CareConnect is an educational prototype intended to demonstrate web development and automation concepts.
 
@@ -154,6 +154,6 @@ It does **not** provide medical diagnosis, treatment recommendations, or emergen
 
 ---
 
-## 👨‍💻 Project Purpose
+## Project Purpose
 
 This project was developed as a **concept-level healthcare support web application for an internship selection assignment**, demonstrating frontend development, form handling, responsive design, and automation concepts.
